@@ -1,0 +1,9 @@
+Package: com.liquidglass.switch
+Name: Liquid Glass Switch
+Version: 1.1.0
+Architecture: iphoneos-arm
+Description: Real Liquid Glass (refraction, distortion, prism) for Settings switches on iOS 12
+Maintainer: You
+Author: You
+Section: Tweaks
+Depends: mobilesubstrate
